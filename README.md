@@ -8,6 +8,6 @@ working at the intersection of deep learning and autonomous systems.
    systems navigate the long tail of real-world driving conditions.
 
 🔬 Beyond AVs, I read broadly across deep learning, computer vision, 
-   and robotics learning conferences.
+   and robotics learning papers.
 
 📫 chunyichou.cs11@nycu.edu.tw
